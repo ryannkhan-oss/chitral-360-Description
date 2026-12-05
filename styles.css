@@ -33,3 +33,12 @@ footer{border-top:1px solid var(--line);padding:35px clamp(20px,6vw,90px);displa
 
 .home-new-experiences{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center;padding:35px 0 10px;border-top:1px solid var(--line)}.home-new-experiences h2{font-size:clamp(28px,4vw,44px);font-weight:400;margin:0 0 12px}.home-new-experiences p:not(.eyebrow){max-width:480px;color:var(--muted);line-height:1.7}.home-experience-links{display:grid;grid-template-columns:1fr 1fr;gap:9px}.home-experience-links button{display:flex;align-items:center;gap:14px;text-align:left;padding:17px;border:1px solid var(--line);background:var(--panel);transition:.2s}.home-experience-links button:hover{border-color:var(--teal);transform:translateY(-2px)}.home-experience-links span{font-size:10px;color:var(--teal)}.home-experience-links strong{font-size:12px;font-weight:500;flex:1}.home-experience-links i{font-style:normal;color:var(--teal)}
 @media(max-width:760px){.home-new-experiences{grid-template-columns:1fr;gap:12px}.home-experience-links{grid-template-columns:1fr}.home-experience-links button{padding:14px}}
+
+.animal-image{display:block;width:100%;height:250px;object-fit:cover;object-position:center;background:#102c3a}
+.animal-credit{display:block;color:var(--muted);font-size:10px;line-height:1.5;margin-top:14px}.animal-credit a{color:var(--teal)}
+.animal-reveal{padding-top:4px}.animal-reveal p{line-height:1.65}
+.festival-tile .tile-image{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Polo_at_Shandur_Top%3B_Tahsin_Shah_05.jpg/960px-Polo_at_Shandur_Top%3B_Tahsin_Shah_05.jpg")!important;background-size:cover;background-position:center}
+.nature-photo{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chitral_Valley_in_the_Laps_of_Tirich_Mir_%287708m%29.jpg/960px-Chitral_Valley_in_the_Laps_of_Tirich_Mir_%287708m%29.jpg")!important;background-size:cover;background-position:center}
+.photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo-card img{height:220px}
+@media(max-width:760px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-card img{height:170px}.photo-card span{padding:11px;font-size:11px}.photo-card small{font-size:8px}.animal-image{height:220px}}
+@media(max-width:420px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:210px}}
