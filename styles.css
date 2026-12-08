@@ -42,3 +42,20 @@ footer{border-top:1px solid var(--line);padding:35px clamp(20px,6vw,90px);displa
 .photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo-card img{height:220px}
 @media(max-width:760px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-card img{height:170px}.photo-card span{padding:11px;font-size:11px}.photo-card small{font-size:8px}.animal-image{height:220px}}
 @media(max-width:420px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:210px}}
+
+/* Exhibition final polish */
+.map-panel{position:relative;overflow:hidden;background:radial-gradient(ellipse at 48% 48%,rgba(43,105,112,.24),transparent 58%),linear-gradient(145deg,#102c39,#07141e 75%);box-shadow:inset 0 0 70px rgba(93,205,195,.06)}
+.map-topline{position:relative;z-index:2;color:#a9c9ca}.map-live{color:#83e2d5}
+.region-map{filter:drop-shadow(0 18px 28px rgba(0,0,0,.22));background:radial-gradient(ellipse at 50% 48%,rgba(86,169,165,.08),transparent 62%)}
+.map-point circle:first-child{filter:drop-shadow(0 0 8px rgba(124,228,220,.45))}
+.map-point circle:nth-child(2){filter:drop-shadow(0 0 6px rgba(124,228,220,.9))}
+.map-point:hover text,.map-point.selected text{fill:#8ef3e4;font-weight:700}
+.map-legend{background:rgba(5,17,25,.65);color:#a4c0c4}
+.place-panel{background:linear-gradient(160deg,rgba(17,48,59,.98),rgba(7,20,29,.98));border-color:rgba(124,228,220,.24)}
+.place-info img{border:1px solid rgba(124,228,220,.22);border-radius:3px}
+.reference-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.reference-links a{display:inline-flex;align-items:center;min-height:40px;padding:9px 12px;border:1px solid rgba(120,226,213,.38);color:var(--teal);text-decoration:none;font-size:10px;letter-spacing:.8px}
+.reference-links a:hover{background:rgba(120,226,213,.09);border-color:var(--teal)}
+.hidden-hero-image{background-color:#102b36;background-size:cover;background-position:center;min-height:300px}
+.journey-controls button:disabled{opacity:.38;cursor:not-allowed}
+@media(max-width:760px){.map-panel,.place-panel{min-height:unset}.region-map{min-height:320px}.map-legend{flex-wrap:wrap;gap:10px}.reference-links a{flex:1 1 100%}}
